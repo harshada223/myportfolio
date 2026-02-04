@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Harshada Chavan | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --bg-dark: #022c22; /* Midnight Emerald */
+            --accent-gold: #fbbf24; /* Soft Gold */
+            --text-light: #f0fdf4;
+            --card-bg: rgba(6, 78, 59, 0.4);
+            --gold-glow: rgba(251, 191, 36, 0.3);
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .navbar-brand { font-family: 'Playfair Display', serif; }
+
+        .masthead {
+            background: linear-gradient(rgba(2, 44, 34, 0.9), rgba(2, 44, 34, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            padding-top: 12rem;
+            padding-bottom: 10rem;
+            border-bottom: 1px solid rgba(251, 191, 36, 0.2);
+        }
+
+        .profile-img {
+            width: 180px; height: 180px; border-radius: 50%;
+            border: 2px solid var(--accent-gold); padding: 8px;
+            object-fit: cover; transition: all 0.5s ease;
+        }
+
+        .navbar {
+            background-color: rgba(2, 44, 34, 0.95);
+            border-bottom: 1px solid rgba(251, 191, 36, 0.1);
+        }
+
+        .nav-link { 
+            color: var(--text-light) !important; font-weight: 300;
+            letter-spacing: 1px; transition: 0.3s;
+        }
+
+        .nav-link:hover { color: var(--accent-gold) !important; }
+
+        .divider {
+            max-width: 3.5rem; height: 3px; background-color: var(--accent-gold);
+            margin: 1.5rem auto; border: none; opacity: 1;
+        }
+
+        .elegant-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            padding: 2.5rem; border-radius: 0px;
+            transition: all 0.4s ease;
+            height: 100%;
+        }
+
+        .elegant-card:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-8px);
+            background: rgba(6, 78, 59, 0.6);
+            box-shadow: 0 15px 30px var(--gold-glow);
+        }
+
+        .social-links a {
+            color: var(--accent-gold);
+            font-size: 1.8rem;
+            margin: 0 15px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-5px);
+            filter: drop-shadow(0 0 10px var(--accent-gold));
+        }
+
+        .table-container {
+            background: var(--card-bg);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            padding: 2rem;
+        }
+
+        .table { color: var(--text-light); border-color: rgba(251, 191, 36, 0.1); }
+        .table-dark { background-color: rgba(0,0,0,0.3); color: var(--accent-gold); }
+
+        .btn-gold {
+            background-color: transparent; color: var(--accent-gold);
+            border: 1px solid var(--accent-gold); padding: 1rem 2.5rem;
+            border-radius: 0; text-transform: uppercase;
+            letter-spacing: 2px; font-size: 0.8rem; transition: 0.4s;
+        }
+
+        .btn-gold:hover { background-color: var(--accent-gold); color: var(--bg-dark); }
+
+        .text-gold { color: var(--accent-gold) !important; }
+
+        input, textarea {
+            background: rgba(255,255,255,0.05) !important;
+            border: 1px solid rgba(251, 191, 36, 0.2) !important;
+            color: white !important; border-radius: 0 !important;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--accent-gold) !important;
+            box-shadow: none !important;
+            background: rgba(255,255,255,0.1) !important;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+<nav class="navbar navbar-expand-lg fixed-top py-3">
+    <div class="container">
+        <a class="navbar-brand text-gold fs-3 fw-bold" href="#page-top">HARSHADA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+            <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Connect</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="masthead text-center">
+    <div class="container px-4">
+        <img src="port img.png" class="profile-img mb-4" alt="Harshada" onerror="this.src='https://ui-avatars.com/api/?name=HC&background=fbbf24&color=022c22'">
+        <h1 class="display-3 mb-2">Harshada Chavan</h1>
+        <p class="text-gold mb-4" style="letter-spacing: 4px; font-weight: 300;">COMPUTER ENGINEERING STUDENT</p>
+        
+        <div class="social-links mb-5">
+            <a href="https://github.com/harshada223" target="_blank"><i class="bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/harshada-chavan-76755a308" target="_blank"><i class="bi-linkedin"></i></a>
+            <a href="mailto:charshada370@gmail.com"><i class="bi-envelope-fill"></i></a>
+        </div>
+
+        <div class="mb-5 fs-4 fw-light italic">
+            <span id="typed"></span>
+        </div>
+        
+        <a class="btn btn-gold" href="#projects">Explore Portfolio</a>
+    </div>
+</header>
+
+<section class="page-section" id="about">
+    <div class="container text-center">
+        <h2 class="display-6">The Journey</h2>
+        <hr class="divider" />
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <p class="lead fw-light opacity-75">
+                    I am a Computer Science Engineering student currently in my third year. I'm developing my skills in C, C++, Java, and Python and looking for opportunities to learn through hands-on experience.
+                </p>
+                <p class="lead fw-light opacity-75">
+                    Interested in artificial intelligence, software development, and hardware systems. I am constantly learning through hands-on projects, with the goal of exploring new technologies and applying them to solve real-world problems.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="page-section bg-black bg-opacity-25" id="education">
+    <div class="container text-center">
+        <h2 class="display-6">Academic Background</h2>
+        <hr class="divider" />
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="table-container shadow-lg">
+                    <table class="table table-bordered mb-0">
+                        <thead class="table-dark">
+                            <tr><th class="py-3 text-uppercase" style="letter-spacing: 2px;">Qualification</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="py-3">B.E. Computer Engineering (Pursuing)</td></tr>
+                            <tr><td class="py-3">HSC (Class XII)</td></tr>
+                            <tr><td class="py-3">SSC (Class X)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="page-section" id="skills">
+    <div class="container text-center">
+        <h2 class="display-6">Technical Expertise</h2>
+        <hr class="divider" />
+        <div class="row g-4 mt-2">
+            <div class="col-md-3">
+                <div class="elegant-card reveal">
+                    <i class="bi bi-terminal-fill text-gold fs-1"></i>
+                    <h5 class="mt-3">Programming</h5>
+                    <p class="small opacity-50">C, C++, Python, Java</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="elegant-card reveal">
+                    <i class="bi bi-code-square text-gold fs-1"></i>
+                    <h5 class="mt-3">Web Architecture</h5>
+                    <p class="small opacity-50">HTML5, CSS3, Bootstrap 5</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="elegant-card reveal">
+                    <i class="bi bi-server text-gold fs-1"></i>
+                    <h5 class="mt-3">Database</h5>
+                    <p class="small opacity-50">MySQL (Basic)</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="elegant-card reveal">
+                    <i class="bi bi-cpu-fill text-gold fs-1"></i>
+                    <h5 class="mt-3">Other Skills</h5>
+                    <p class="small opacity-50">Problem Solving, Quick Learner, Communication</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="page-section bg-black bg-opacity-25" id="projects">
+    <div class="container">
+        <h2 class="text-center display-6">Projects</h2>
+        <hr class="divider" />
+        <div class="row g-4 mt-2">
+            <div class="col-lg-6">
+                <div class="elegant-card reveal">
+                    <h4 class="text-gold">Hotel Management System</h4>
+                    <p class="opacity-75">Automated system for room booking and customer data management.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="elegant-card reveal">
+                    <h4 class="text-gold">Responsive Portfolio</h4>
+                    <p class="opacity-75">High-performance personal brand site built using HTML, CSS, Bootstrap 5.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="page-section" id="contact">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="elegant-card">
+                    <h2 class="text-center text-gold mb-4">Inquiries</h2>
+                    <form id="contactForm">
+                        <div class="mb-3"><input class="form-control" type="text" placeholder="Full Name" required /></div>
+                        <div class="mb-3"><input class="form-control" type="email" placeholder="Email Address" required /></div>
+                        <div class="mb-4"><textarea class="form-control" style="height: 10rem" placeholder="Your Message" required></textarea></div>
+                        <button class="btn btn-gold w-100" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-5 text-center border-top border-secondary bg-black">
+    <div class="container">
+        <div class="small opacity-50 text-uppercase" style="letter-spacing: 2px;">
+            © 2026 Harshada Chavan • Built for Excellence
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+    new Typed('#typed', {
+        strings: [
+            "Third-year CS Engineering Student.",
+            "Experienced in C, C++, Python, Java.",
+            
+        ],
+        typeSpeed: 60, backSpeed: 40, loop: true
+    });
+
+    ScrollReveal().reveal('.reveal', { 
+        delay: 200, distance: '40px', origin: 'bottom', duration: 1000, interval: 150 
+    });
+</script>
+</body>
+</html>
